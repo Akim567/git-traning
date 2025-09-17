@@ -1,2 +1,2 @@
-# Git traning
-This line is from feature/test branch
+# Git training
+This line changed on feature
